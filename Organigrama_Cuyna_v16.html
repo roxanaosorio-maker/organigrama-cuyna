@@ -440,7 +440,7 @@ function renderNode(node){
 }
 
 const root = document.getElementById('treeRoot');
-root.appendChild(renderNode(byId['ramon']));
+root.appendChild(renderNode(NODES.find(n => !n.manager) || NODES[0]));
 /* Kitchen Ops: añadir señal de "ampliar estructura" dentro de la etiqueta de rama */
 (function(){
   const kEl = root.querySelector('[data-id="b-kitchen"]');
